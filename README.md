@@ -3,6 +3,9 @@
 Translate whatever you type, from the launcher: `dt hello world` → the result line shows the
 translation and Enter copies it.
 
+**Open source (MPL-2.0)** — audit it, build it, or point the AI engine at any OpenAI-compatible
+endpoint: https://github.com/seigwen/dualtran-flow
+
 - **Google Translate** — no key, no configuration
 - **AI** — any OpenAI-compatible endpoint with your own key (OpenAI, DeepSeek, OpenRouter, a
   local Ollama). Python's `urllib` runs outside the browser, so there is no CORS wall.
